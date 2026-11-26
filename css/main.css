@@ -191,7 +191,6 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
   .main-nav ul{flex-direction:column}
   .main-nav a{padding:13px 12px;white-space:normal}
   .nav-toggle{display:block}
-  .brand img{width:190px}
   .brand-name{font-size:20px}
   .header-cta .btn{display:none}
   .header-cta .btn-wa{display:inline-flex}
@@ -219,7 +218,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .hero-card-flat{transform:none;box-shadow:var(--shadow-hero)}
 .hero-card-flat img{aspect-ratio:16/9;object-fit:cover}
 @media (max-width:1023px){
-  .header-inner{gap:8px}
+  .header-inner{gap:8px;padding:10px 0}
+  .brand{margin:0 auto}
   .main-nav{order:4;flex-basis:100%;display:none}
   .main-nav.open{display:block}
   .main-nav ul{flex-direction:column}
