@@ -212,7 +212,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .marquee-track span{padding-right:80px}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion: reduce){.marquee-track{animation:none;white-space:normal}}
+@media (prefers-reduced-motion: reduce){.marquee-track{animation:none;white-space:normal;display:block;text-align:center;padding:10px 16px}.marquee-track span[aria-hidden="true"]{display:none}.marquee-track span{padding-right:0}}
 .hero-banner img{max-width:100%;max-height:calc(100vh - 180px);width:auto;height:auto;margin:0 auto;display:block;object-fit:contain}
 .about-logo{width:300px;max-width:70%;height:auto;margin-bottom:10px}
 .hero-card-flat{transform:none;box-shadow:var(--shadow-hero)}
